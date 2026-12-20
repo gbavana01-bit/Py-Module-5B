@@ -36,7 +36,8 @@ print(df)
 ```
 
 ## Output
-<img width="675" height="492" alt="image" src="https://github.com/user-attachments/assets/8705a3c0-e16b-4540-8346-25037e088a7c" />
+<img width="922" height="197" alt="image" src="https://github.com/user-attachments/assets/ca67fac2-385e-42fe-94ec-ad9be13f930f" />
+
 
 ## Result
 Successfully created and displayed a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
