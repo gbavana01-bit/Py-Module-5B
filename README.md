@@ -179,7 +179,7 @@ print(combined_df)
 ```
 
 ## Output
-<img width="402" height="583" alt="image" src="https://github.com/user-attachments/assets/5722ac5b-8d9f-49d2-9cc8-fd0bbb350982" />
+<img width="941" height="212" alt="image" src="https://github.com/user-attachments/assets/2bdbc395-880c-4f5a-b0c2-f25316a6ed8c" />
 
 ## Result
 Successfullly wrote a Python program using Pandas to **join two DataFrames along rows** (row-wise concatenation) and assign all data to a new DataFrame.
