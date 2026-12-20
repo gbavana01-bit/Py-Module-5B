@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## Bavana G (26018123)
 # 1. NumPy Program: Column-wise Sorting of a 2D Array
 
 ## 🎯 Aim
@@ -21,7 +21,8 @@ print("sorted array\n",np.sort(array,axis=0))
 ```
 
 ## Output
-<img width="470" height="318" alt="Screenshot 2025-10-20 040516" src="https://github.com/user-attachments/assets/400bb1af-098b-4fa9-90c3-3c7ae5effc55" />
+<img width="940" height="272" alt="image" src="https://github.com/user-attachments/assets/a5234dc4-ecfd-4007-a3e9-62df53aab59b" />
+
 
 ## Result
 Successfully wrote a **NumPy** program that sorts the elements in each column of a given 2D array in ascending order.
