@@ -26,6 +26,7 @@ print("Updated array:")
 print(updated_array)
 ```
 ## Output
+
 <img width="921" height="122" alt="image" src="https://github.com/user-attachments/assets/ac5e4603-29ef-4c82-b504-71194399c53c" />
 
 ## Result
