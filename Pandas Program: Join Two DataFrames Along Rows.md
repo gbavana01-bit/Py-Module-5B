@@ -46,5 +46,6 @@ print(combined_df)
 
 <img width="941" height="212" alt="image" src="https://github.com/user-attachments/assets/2bdbc395-880c-4f5a-b0c2-f25316a6ed8c" />
 
+
 ## Result
 Successfullly wrote a Python program using Pandas to **join two DataFrames along rows** (row-wise concatenation) and assign all data to a new DataFrame.
