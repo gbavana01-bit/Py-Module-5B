@@ -54,6 +54,8 @@ print(np.where(x == y))
 ```
 ## Output
 
+<img width="932" height="107" alt="image" src="https://github.com/user-attachments/assets/ff9d9aa1-a373-43c0-a09c-e7b36609627e" />
+
 
 ## Result
 Successfully wrote a Python program using **NumPy** that finds the indices where elements in array `x` are greater than or equal to their corresponding elements in array `y`.
