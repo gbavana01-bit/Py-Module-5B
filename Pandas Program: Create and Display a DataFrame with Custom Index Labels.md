@@ -36,6 +36,7 @@ print(df)
 ```
 
 ## Output
+
 <img width="922" height="197" alt="image" src="https://github.com/user-attachments/assets/ca67fac2-385e-42fe-94ec-ad9be13f930f" />
 
 
