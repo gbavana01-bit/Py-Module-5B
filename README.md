@@ -85,7 +85,9 @@ print("Updated array:")
 print(updated_array)
 ```
 ## Output
-<img width="673" height="310" alt="image" src="https://github.com/user-attachments/assets/3693957c-3ddd-4d77-9cc9-605f80e8d3a6" />
+
+<img width="921" height="122" alt="Screenshot 2026-12-20 141258" src="https://github.com/user-attachments/assets/beb89acb-a41f-44b5-9ddd-b0e780cb9a6a" />
+
 
 ## Result
 Successfully wrote a **NumPy** program that deletes the second column from a given 2D array and inserts a new column at the same position.
