@@ -17,6 +17,9 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
+Name: Bavana G
+
+Reg no:26018123
 ```py
 import pandas as pd
 
